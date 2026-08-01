@@ -11,13 +11,13 @@
   "interstitial_ad1": "",
   "interstitial_ad2": "",
   "dialog_show": "0",
-  "affiliate_weburl1": "https://223.quziko.com/intro/question",
+  "affiliate_weburl1": "",
   "affiliate_weburl2": "",
   "affiliate_weburl3": "",
   "affiliate_weburl4": "",
   "affiliate_img_list": [ 
-    "https://paisekamayeonline.in/Images/ban.png",
-    "https://paisekamayeonline.in/Images/banner.png"
+    "",
+    ""
   ],
   "native_count": "1",
   "inter_count": "5",
